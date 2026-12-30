@@ -1,3 +1,6 @@
+package pessoas;
+import java.util.Objects;
+
 import excecoes.DadoInvalidoException;
 
 public abstract class Usuario {
@@ -5,12 +8,17 @@ public abstract class Usuario {
     private String login;
     private String senha;
 
-    public Boolean logar(String login, String senha) throws DadoInvalidoException{
-        if (login != this.login){
+    public Usuario(String nome, String login, String senha) {
+        this.nome = nome;
+        this.login = login;
+        this.senha = senha;
+    }
+
+    public Boolean logar(String login, String senha) throws DadoInvalidoException {
+        if (!Objects.equals(login, this.login)) {
             throw new DadoInvalidoException("Login invalido");
         }
-        //antes da senhorita Monicky surtar, não tem banco de dados, quer que login seja o que porra?
-        if (this.senha != senha){
+        if (!Objects.equals(senha, this.senha)) {
             throw new DadoInvalidoException("Senha invalida");
         }
         return true;
