@@ -59,7 +59,8 @@ public class Main {
             telaDiligencia.anexarLaudo(inquerito, "Pericia em celular");
 
             RelatorioFinal relatorio = telaInquerito.emitirRelatorio(inquerito);
-
+            //essa parte foi DECORADA com IA senhorita monicky.
+            //temos que adicionar uso de terminal, esse pre uso é para funcionar como teste. ja que eu tinha que testar varias vezes tem dados pre alocados.
             System.out.println("--- Resumo ---");
             System.out.println("Boletim protocolo: " + boletim.getProtocolo());
             System.out.println("Inquerito id: " + inquerito.getId());
